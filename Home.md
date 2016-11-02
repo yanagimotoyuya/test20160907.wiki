@@ -6,3 +6,10 @@ Welcome to the test20160907 wiki!
 
 ##howto detail usering in java
 (https://devcenter.heroku.com/articles/connecting-to-relational-databases-on-heroku-with-java)
+
+####what is dyno
+
+##
+javax.servlet.ServletException: org.postgresql.util.PSQLException: FATAL: database "srzpgehvjaipad" does not exist
+
+???
