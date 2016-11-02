@@ -13,3 +13,6 @@ Welcome to the test20160907 wiki!
 javax.servlet.ServletException: org.postgresql.util.PSQLException: FATAL: database "srzpgehvjaipad" does not exist
 
 ???
+
+psql coomand in heroku 
+_To establish a psql session with your remote database use heroku pg:psql._
