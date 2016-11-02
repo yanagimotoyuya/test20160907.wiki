@@ -4,5 +4,5 @@ Welcome to the test20160907 wiki!
 [https://devcenter.heroku.com/articles/getting-started-with-java#introduction]
 ! this sample app crete then create postress  database in 多分
 
-howto detail usering in java
+##howto detail usering in java
 (https://devcenter.heroku.com/articles/connecting-to-relational-databases-on-heroku-with-java)
