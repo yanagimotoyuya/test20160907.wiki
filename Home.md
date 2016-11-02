@@ -16,3 +16,15 @@ javax.servlet.ServletException: org.postgresql.util.PSQLException: FATAL: databa
 
 psql coomand in heroku 
 _To establish a psql session with your remote database use heroku pg:psql._
+
+
+i wanna pull to rocal from heroku remote.
+
+ローカルのpostgres に　role 追加
+http://qiita.com/ibara1454/items/40ce2d82926f48cf02bc
+
+CREATE ROLE ryo LOGIN CREATEDB PASSWORD '';
+
+なぜ nomalにpsqlをやるとdatbasenameとしてユーザー名を読むのか？
+
+
