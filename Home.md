@@ -66,3 +66,7 @@ https://wiki.postgresql.org/wiki/Alter_column_position/ja
 
 #まとめ
 comming soon...
+
+###tasks
+I wanna do useing map in map 
+http://stackoverflow.com/questions/5056708/storing-hashmap-in-a-hashmap
