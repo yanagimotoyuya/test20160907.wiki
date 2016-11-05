@@ -14,6 +14,8 @@ javax.servlet.ServletException: org.postgresql.util.PSQLException: FATAL: databa
 
 ???
 
+
+
 psql coomand in heroku 
 _To establish a psql session with your remote database use heroku pg:psql._
 
@@ -70,3 +72,11 @@ comming soon...
 ###tasks
 I wanna do useing map in map 
 http://stackoverflow.com/questions/5056708/storing-hashmap-in-a-hashmap
+
+
+##timestamp -> datetime
+[http://alvinalexander.com/java/java-timestamp-example-current-time-now](http://alvinalexander.com/java/java-timestamp-example-current-time-now)
+
+and timestamp - > 
+`String S = new SimpleDateFormat("MM/dd/yyyy").format(myTimestamp);`
+
