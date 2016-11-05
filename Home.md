@@ -77,6 +77,6 @@ http://stackoverflow.com/questions/5056708/storing-hashmap-in-a-hashmap
 ##timestamp -> datetime
 [http://alvinalexander.com/java/java-timestamp-example-current-time-now](http://alvinalexander.com/java/java-timestamp-example-current-time-now)
 
-and timestamp - > 
-`String S = new SimpleDateFormat("MM/dd/yyyy").format(myTimestamp);`
+and 
+`timestamp - > String S = new SimpleDateFormat("MM/dd/yyyy").format(myTimestamp);`
 
