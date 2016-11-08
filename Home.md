@@ -82,3 +82,14 @@ and
 
 ``timestamp - > String S = new SimpleDateFormat("MM/dd/yyyy").format(myTimestamp);``
 
+##encoding.
+なぜかデフォルトだと、見慣れない文字コードになる。
+
+
+##jquery とか　bootstarpとか
+[http://www.webjars.org/](http://www.webjars.org/)
+使うのがいいみたい
+
+
+
+
