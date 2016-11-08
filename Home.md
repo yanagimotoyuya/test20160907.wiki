@@ -1,3 +1,8 @@
+#environment
+Working with server: jetty/9.2.11.v20150529
+Servlet Specification: 3.1
+JSP version: 2.3
+
 Welcome to the test20160907 wiki!
 
 ##get started
