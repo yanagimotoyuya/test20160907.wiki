@@ -100,5 +100,6 @@ and
 WEB-INFとか
 [https://www.eclipse.org/jetty/documentation/9.4.x/configuring-webapps.html](https://www.eclipse.org/jetty/documentation/9.4.x/configuring-webapps.html)
 
-
+##targetに書いとけばローカルにとけば、、
+ローカル変数
 
