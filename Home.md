@@ -106,3 +106,5 @@ APD
 ##targetに書いとけばローカルにとけば、、
 ローカル変数
 
+
+standard convention  =　標準規約
