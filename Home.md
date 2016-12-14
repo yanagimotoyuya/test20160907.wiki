@@ -110,3 +110,6 @@ APD
 
 
 standard convention  =　標準規約
+
+###カラムの追加
+ALTER TABLE notebook_posts ADD status text DEFAULT 'active'
