@@ -34,6 +34,8 @@ CREATE ROLE ryo LOGIN CREATEDB PASSWORD '';
 
 なぜ nomalにpsqlをやるとdatbasenameとしてユーザー名を読むのか？
 
+* heroku pg:psql --app test20160907*
+
 
 ##test_database 
 CREATE TABLE playground (
