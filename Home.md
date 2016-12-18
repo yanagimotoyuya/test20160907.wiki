@@ -113,3 +113,6 @@ standard convention  =　標準規約
 
 ###カラムの追加
 ALTER TABLE notebook_posts ADD status text DEFAULT 'active'
+
+ALTER TABLE notebook_posts ADD status text DEFAULT 'active'
+ALTER TABLE notebook_posts ADD image bytea DEFAULT null;//テーブル追加
